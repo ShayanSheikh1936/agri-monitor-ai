@@ -226,14 +226,14 @@ export default function ContactUs() {
               <h4>Which crops are supported?</h4>
               <p>
                 We currently support wheat, rice, cotton, sugarcane, maize, and
-                several vegetable crops commonly grown across Pakistan.
+                several vegetable and herbs crops that grown worldwide.
               </p>
             </div>
             <div className={styles.faqItem}>
               <h4>Can I get alerts on my phone?</h4>
               <p>
                 Absolutely. Once you create an account and set up your farm,
-                you will receive Email, SMS and push notifications for weather
+                you will receive Email push notifications for weather
                 warnings, irrigation reminders, and pest alerts.
               </p>
             </div>

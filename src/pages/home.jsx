@@ -153,7 +153,8 @@ export default function Home() {
                 </video>
                 <div className=" absolute top-1/4 md:top-1/5 flex transform -translate-x-1/2 left-1/2 w-full items-center justify-between">
                     <div className="ml-4 pr-4 md:pr-0 md:w-1/2 flex flex-col gap-9 md:gap-5">
-                        <p className="text-2xl text-[var(--text-h)] mt-2 font-sans text-wrap ">#1 Agricultural Monitoring Platform</p>
+                        <p className="text-2xl text-[var(--text-h)] mt-2 font-sans text-wrap ">Global #1 AI-Powered Agricultural Monitoring Platform
+</p>
                         <h1 className="lg:text-9xl lg:w-fit lg:max-w-none font-bold text-[var(--text-h)] bebas-neue-regular md:text-8xl md:w-100 w-full max-w-100 text-6xl sm:text-7xl  ">AI Powered Agricultural Monitoring</h1>
                     </div>
                     <div className="lg:w-fit lg:place-items-center lg:w-1/2 md:w-72 md:grid lg:grid  max-w-md mr-2 hidden">

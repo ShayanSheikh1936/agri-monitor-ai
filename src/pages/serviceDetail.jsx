@@ -46,7 +46,7 @@ const serviceData = {
     ],
     benefits: [
       { icon: Camera, title: "Photo-Based Diagnosis", desc: "Snap a photo and get results in under 5 seconds — no lab wait times." },
-      { icon: Bug, title: "Pest Recognition", desc: "Identify common Pakistani crop pests with treatment suggestions." },
+      { icon: Bug, title: "Pest Recognition", desc: "Identify common crop pests with treatment suggestions." },
       { icon: History, title: "Scan History Log", desc: "Track every scan per crop with timestamps and recovery notes." },
       { icon: Bell, title: "Outbreak Alerts", desc: "Regional pest and disease alerts from the farming community." },
       { icon: BarChart3, title: "Health Analytics", desc: "Monitor crop health trends over the entire growing season." },
@@ -149,7 +149,7 @@ const serviceData = {
       "The system provides safe application guidelines, pre-harvest intervals, and integrated pest management (IPM) strategies that reduce chemical dependency while protecting your crop from devastating pest outbreaks.",
     ],
     benefits: [
-      { icon: Bug, title: "Pest Identification", desc: "AI identifies common Pakistani crop pests from photos." },
+      { icon: Bug, title: "Pest Identification", desc: "AI identifies common crop pests from photos." },
       { icon: MapPin, title: "Regional Alerts", desc: "Community-reported pest outbreaks mapped in real-time." },
       { icon: Shield, title: "Safe Application", desc: "Dosage guidelines and pre-harvest interval reminders." },
       { icon: Leaf, title: "IPM Strategies", desc: "Integrated pest management combining biological and chemical controls." },

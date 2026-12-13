@@ -93,7 +93,7 @@ export default function Services() {
         <p className={styles.heroSub}>
           Six AI-driven tools designed to monitor, predict, and optimize every
           stage of your crop — from soil preparation to harvest. Explore how
-          AgriMonitor empowers Pakistani farmers.
+          AgriMonitor empowers farmers.
         </p>
       </section>
 
@@ -162,7 +162,7 @@ export default function Services() {
             Ready to Grow Smarter?
           </h2>
           <p className={styles.ctaText}>
-            Join thousands of Pakistani farmers already using AgriMonitor to
+            Join thousands of WorldWide farmers already using AgriMonitor to
             optimize yields, save water, and reduce costs.
           </p>
           <Link to="/signup" className={styles.ctaBtn}>

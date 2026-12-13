@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://agrimonitorai.netlify.app/">
+  <a href="https://agri-monitorai.netlify.app/">
     <img src="https://img.shields.io/badge/Live_Demo-Netlify-brightgreen?style=flat-square" alt="Live Demo" />
   </a>
   <img src="https://img.shields.io/badge/React-19-blue?style=flat-square&logo=react" alt="React" />
@@ -41,7 +41,7 @@
 
 The platform connects to external AI endpoints for intelligent analysis (crop disease detection from photos, recommendation generation, timeline planning) and stores all user data securely in Firebase (Authentication + Firestore + Realtime Database).
 
-> **Live URL:** [https://agrimonitorai.netlify.app/](https://agrimonitorai.netlify.app/)
+> **Live URL:** [https://agri-monitorai.netlify.app/](https://agri-monitorai.netlify.app/)
 
 ---
 

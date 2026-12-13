@@ -5,7 +5,7 @@
 <h1 align="center">Agri Monitor</h1>
 
 <p align="center">
-  <strong>Pakistan's #1 AI-Powered Agricultural Monitoring Platform</strong><br />
+  <strong>Global #1 AI-Powered Agricultural Monitoring Platform</strong><br />
   Smart crop management, real-time weather intelligence, market rates, expert Agri Doctor consultations and AI-driven insights — all in one dashboard.
 </p>
 
